@@ -1,7 +1,7 @@
 <img src='bannernew.png' alt="banner"></img>
 
 # About Me:
-#### Hi, I'm Sina an independent Developer and Designer. <br><br> Just launched My [New Website](https://www.sinazare.xyz). <hr> What really matters to me is the impact of my work on people's experience, and that's positioned me where I am today.
+#### Hi, I'm Sina an independent Developer and Designer. <br><br> Just launched My [New Website](https://sinazarewebsite.vercel.app). <hr> What really matters to me is the impact of my work on people's experience, and that's positioned me where I am today.
 <hr/>
 
 #### Currently, I'm learning <b>Full-Stack<b/> by building various Projects to Add them to my Portfolio.
