@@ -11,7 +11,7 @@ Independent developer & designer focused on the impact of craft on how people ex
 - **[Remnoten](https://github.com/sina-sparkn/Remnoten)** — habit tracker, task manager & smart reminder assistant for Telegram
 - **[sinacooks](https://github.com/sina-sparkn/sinacooks)** — full-stack recipe platform (React, NestJS, Prisma, Strapi, PostgreSQL)
 - **[SF-Symbols-Icons](https://github.com/sina-sparkn/SF-Symbols-Icons)** — icon collection inspired by Apple's SF Symbols · [live](https://sf-symbols.vercel.app)
-- **[chand_shode](https://github.com/sina-sparkn/chand_shode_currency_tracking_app)** — currency price tracker PWA with Next.js & shadcn/ui · [live](https://cheghadshod.ir)
+- **[chand_shode](https://github.com/sina-sparkn/chand_shode_currency_tracking_app)** — currency price tracker PWA with Next.js & shadcn/ui · [live](https://cheghad.vercel.app)
 
 ---
 
