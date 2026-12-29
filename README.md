@@ -21,4 +21,4 @@ Independent developer & designer focused on the impact of craft on how people ex
   <img src="./assets/stack.svg" alt="Stack — Frontend &amp; Design: TypeScript, React, Next.js, Tailwind CSS, Vite, Framer Motion, Figma. Backend &amp; Data: Node.js, NestJS, Go, PostgreSQL, Prisma, Supabase, Cloudflare Workers. Web3 &amp; Other: Solidity, ethers.js, TGCloud." width="100%" />
 </p>
 
-[Email](mailto:sina.hakim.red@gmail.com) · [GitHub](https://github.com/sina-sparkn)
+[Website](https://sinazarewebsite.vercel.app) · [Email](mailto:sina.hakim.red@gmail.com) · [GitHub](https://github.com/sina-sparkn)
